@@ -1,0 +1,2 @@
+- [variables_iterators](variables_iterators.md)
+- [pseudo_code_max_min](pseudo_code_ma_min.md)
